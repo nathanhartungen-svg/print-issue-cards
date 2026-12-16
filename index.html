@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Print Issue Cards for Jira: documentation and support</title><link rel="stylesheet" href="style.css"></head><body>
+<header><img src="logo.png" alt=""><h1>Print Issue Cards</h1></header>
+<nav><a href="#start">Getting started</a><a href="#templates">Templates</a><a href="#designer">Card designer</a><a href="#sync">Board sync</a><a href="#faq">FAQ</a><a href="#support">Support</a><a href="privacy.html">Privacy</a></nav>
+
+<h2 id="start">Getting started</h2>
+<ol>
+<li>On a board, open the <b>•••</b> menu and choose <b>Print cards</b>. You can also start from the backlog, a sprint's menu, search results (<b>Print issues as cards</b>), a single issue, or the <b>Print Issue Cards</b> page in the project sidebar.</li>
+<li><b>1. What to print:</b> a column, the active sprint, the backlog, a sprint, "Not printed yet", "Mine, not printed yet", "My last printed", or your own JQL. Tick <b>Only issues not printed yet</b> to skip cards you already have.</li>
+<li><b>2. Template:</b> pick a ready-made template or one of yours.</li>
+<li><b>3. Print:</b> click <b>Print / Save as PDF</b>. In the print dialog, set margins to "None" and scale to 100%.</li>
+<li>After printing, click <b>Mark as printed</b>. The app remembers this in Jira (JQL: <code>printedByIssueCards is EMPTY</code> finds issues not printed yet).</li>
+</ol>
+
+<h2 id="templates">Templates</h2>
+<p>Every setting is visible under the template: fields and their order, picture top left (QR code, assignee photo, issue type icon, your logo), font size, colour bar, both sides, paper, orientation, cards per page, card margins, outline and cutting markers.</p>
+<ul>
+<li><b>Save</b> / <b>Save as new…</b> stores the template for the whole Jira site.</li>
+<li><b>Use as default for PROJECT</b> makes a template the starting point in that project.</li>
+<li><b>Export templates</b> / <b>Import templates</b> moves templates between sites and teams as a small file or copied text.</li>
+</ul>
+<p class="note">Coming from Agile Cards? Its templates can't be exported, but the same options exist here with the same names (field order, image top left, print on both sides, cutting markers, card outline, colour bars). Rebuilding a template usually takes two minutes.</p>
+
+<h2 id="designer">Card designer (free layout)</h2>
+<p>Click <b>Edit layout</b> next to the template. Drag any element to move it and pull the blue corner to resize. Add fields (custom fields included), text, a picture or logo, a QR code, the assignee photo, the issue type icon or the issue key. Arrow keys nudge the selected element; Alt + arrow keys resize it; Delete removes it. Positions are relative, so the layout fits every card size.</p>
+
+<h2 id="sync">Sync board from photo</h2>
+<ol>
+<li>Open the <b>Sync board from photo</b> tab and choose the board.</li>
+<li><b>Print column cards</b> once and hang one above each column of your wall.</li>
+<li>Print your issue cards with a QR code. The template <b>Board sync cards</b> has a large code that photographs well.</li>
+<li>Take one or more photos of the wall (column cards included) and click <b>Upload photos…</b>.</li>
+<li>Check the list. Only real workflow transitions are offered. Click <b>Apply</b> to move the issues in Jira.</li>
+</ol>
+<p>Tips: photograph from 1–2 m with good light; split a long wall into several photos. Photos are read in your browser and are never uploaded or stored.</p>
+
+<h2 id="faq">FAQ</h2>
+<p><b>Which permissions does it need?</b> It reads the issues you can see, writes the "printed" marker (an issue property) and, only when you click Apply in board sync, transitions issues. Everything runs as you, with your Jira permissions.</p>
+<p><b>Does data leave Atlassian?</b> No. The app is hosted on Atlassian Forge and contacts no outside servers.</p>
+<p><b>Why do some cards show initials instead of a photo?</b> Only avatars hosted by Atlassian are shown. Pure Gravatar pictures are replaced by initials so the app needs no outside network access.</p>
+
+<h2 id="support">Support</h2>
+<p>Email <a href="mailto:office@hvh.company">office@hvh.company</a>. We answer within one business day (Monday–Friday, 9:00–17:00 CET/CEST). Please include your Jira site URL, what you clicked and a screenshot.</p>
+<p>Bugs and feature requests: same address. Security issues: same address with "Security" in the subject; we answer within 24 hours.</p>
+<footer>Print Issue Cards is made by Nathan Hartung von Hartungen. Not affiliated with or endorsed by Atlassian. <a href="privacy.html">Privacy policy</a></footer>
+</body></html>
