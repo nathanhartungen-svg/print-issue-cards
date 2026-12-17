@@ -8,12 +8,12 @@
 <ul>
 <li>Jira versions of the project you open (names, dates, descriptions, status), read and changed through Jira's own interfaces.</li>
 <li>Issue keys, summaries, types and statuses, only to show release notes on your screen. They are not stored.</li>
-<li>An activity log per project: time, action, version name, and the name and Atlassian account ID of the person who acted. It is stored in Atlassian Forge storage on Atlassian's infrastructure, at most 200 entries per project.</li>
+<li>An activity log per project: time, action, version name, and the Atlassian account ID of the person who acted. Names are looked up from Jira when the log is shown and are not stored. It is stored in Atlassian Forge storage on Atlassian's infrastructure, at most 200 entries per project.</li>
 </ul>
 <h2>Where data is stored</h2>
 <p>Only inside Atlassian Cloud ("Runs on Atlassian"). The app sends no data to the provider or to any third party and uses no cookies, tracking or analytics.</p>
 <h2>How long</h2>
-<p>Activity log entries are kept until they are pushed out by newer entries or the app is uninstalled; Forge then deletes the app's storage.</p>
+<p>Activity log entries are kept until they are pushed out by newer entries or the app is uninstalled; Forge then deletes the app's storage. Every week the app reports the stored account IDs to Atlassian's personal data reporting service and removes the IDs of closed accounts.</p>
 <h2>Your rights</h2>
 <p>Under the GDPR you may ask for access, correction, deletion, restriction and objection. Write to <a href="mailto:office@hvh.company">office@hvh.company</a>. You may also complain to the Austrian Data Protection Authority (dsb.gv.at).</p>
 <footer><a href="index.html">Back to documentation</a></footer>
