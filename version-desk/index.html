@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Version Desk for Jira: documentation and support</title><link rel="stylesheet" href="style.css"></head><body>
+<header><img src="logo.png" alt=""><h1>Version Desk</h1></header>
+<nav><a href="#setup">Setup</a><a href="#use">Daily use</a><a href="#across">Across projects</a><a href="#faq">FAQ</a><a href="#support">Support</a><a href="privacy.html">Privacy</a></nav>
+<p>Version Desk lets the people who plan releases manage Jira versions (fix versions) without the <b>Administer Projects</b> permission.</p>
+
+<h2 id="setup">Setup (Jira admin or project admin, 2 minutes)</h2>
+<ol>
+<li>Install Version Desk from the Atlassian Marketplace.</li>
+<li>Open a project and click <b>Project settings</b> in the left sidebar, then <b>Permissions</b>.</li>
+<li>Click <b>Actions</b> (top right), then <b>Edit permissions</b>.</li>
+<li>Find <b>Manage versions (Version Desk)</b> and click <b>Update</b>.</li>
+<li>Choose a project role (for example a new role <i>Release managers</i>), a group or single users, and click <b>Update</b>.</li>
+</ol>
+<p class="note">Permission schemes are shared between projects. Granting the permission to a project role lets each project decide who holds that role.</p>
+
+<h2 id="use">Daily use</h2>
+<p>Open the project and click <b>Version Desk</b> in the project sidebar. Everything is on one page:</p>
+<ul>
+<li><b>Create version</b>: name, start date, release date, description.</li>
+<li><b>Versions</b>: filter Unreleased / Released / Archived / All, search, reorder with ▲ ▼, see progress and overdue releases.</li>
+<li><b>Selected version</b>: edit; <b>Release</b> (optionally move unresolved issues to another version); <b>Archive</b>, <b>Unrelease</b>, <b>Unarchive</b>; <b>Merge</b> into another version; <b>Delete</b> and choose where its issues go.</li>
+<li><b>Release notes</b>: issues of the version grouped by type, as plain text, Markdown or HTML, with a Copy button. Only issues you may see are included.</li>
+<li><b>Activity</b>: who created, released, merged or deleted which version and when.</li>
+</ul>
+
+<h2 id="across">Release across projects</h2>
+<p>Type a version name, tick the projects and click <b>Preview</b>. Then <b>Create in selected projects</b> or <b>Release in selected projects</b>. Projects where you lack the permission are skipped and listed.</p>
+
+<h2 id="faq">FAQ</h2>
+<p><b>Is it safe to let non-admins do this?</b> Version Desk checks on every click that you can browse the project and hold <b>Manage versions (Version Desk)</b> or are a project admin. It can only change versions, nothing else in the project settings.</p>
+<p><b>Why does Jira's history show the app as the author?</b> The change is made by the app on your behalf, because you lack the Jira permission. That is why Version Desk keeps its own activity log with your name.</p>
+<p><b>Does data leave Atlassian?</b> No. Version Desk runs on Atlassian Forge and contacts no outside servers.</p>
+<p><b>What happens on uninstall?</b> Versions stay exactly as they are in Jira. The activity log stored by the app is removed by Forge.</p>
+
+<h2 id="support">Support</h2>
+<p>Email <a href="mailto:office@hvh.company">office@hvh.company</a>. We answer within one business day (Monday–Friday, 9:00–17:00 CET/CEST). Please include your Jira site URL, what you clicked and a screenshot.</p>
+<p>Security issues: same address with "Security" in the subject; we answer within 24 hours.</p>
+<footer>Version Desk is made by Nathan Hartung von Hartungen. Not affiliated with or endorsed by Atlassian. <a href="privacy.html">Privacy policy</a></footer>
+</body></html>
